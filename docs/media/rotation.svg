@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 492" width="1120" height="492" role="img" aria-labelledby="title desc">
+<title id="title">二传在后排时的攻防分工</title>
+<desc id="desc">左图是发球后我方基本防守位置，右图是一传后进攻路线。二传从右后方插上，主攻从左侧拉开，副攻打快，接应从右路进攻。</desc>
+<defs><marker id="head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path fill="#8af4da" d="M0 0L10 5L0 10Z"/></marker></defs>
+<rect width="1120" height="492" rx="18" fill="#101e32"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="bold" text-anchor="middle">
+<g transform="translate(27 0)">
+<text x="260" y="49" font-size="30" fill="#fafbff">发球之后 · 各守一片</text>
+<rect x="10" y="90" width="500" height="350" rx="3" fill="#224660" stroke="#95bbd6" stroke-width="2"/>
+<path d="M10 90H510V252H10Z" fill="#2b526c"/>
+<path d="M10 252H510" stroke="#8db2c4" stroke-width="3" stroke-dasharray="13,9"/>
+<path d="M2 90H518" stroke="#e7eef7" stroke-width="6"/>
+<text x="260" y="80" fill="#bdd3e1" font-size="19">球网</text>
+
+<g transform="translate(95 183)">
+<rect x="-67" y="-25" width="134" height="50" rx="25" fill="#ffda85"/>
+<text y="9" fill="#0b2236" font-size="25">主攻 OH</text>
+<text y="-43" font-size="23" fill="#e8f4ff">4 号位</text></g><g transform="translate(260 183)">
+<rect x="-67" y="-25" width="134" height="50" rx="25" fill="#ffda85"/>
+<text y="9" fill="#0b2236" font-size="25">副攻 MB</text>
+<text y="-43" font-size="23" fill="#e8f4ff">3 号位</text></g><g transform="translate(425 183)">
+<rect x="-67" y="-25" width="134" height="50" rx="25" fill="#ffda85"/>
+<text y="9" fill="#0b2236" font-size="25">接应 OP</text>
+<text y="-43" font-size="23" fill="#e8f4ff">2 号位</text></g><g transform="translate(95 375)">
+<rect x="-67" y="-25" width="134" height="50" rx="25" fill="#dae9f7"/>
+<text y="9" fill="#0b2236" font-size="25">副攻 MB</text>
+<text y="-43" font-size="23" fill="#e8f4ff">5 号位</text></g><g transform="translate(260 375)">
+<rect x="-67" y="-25" width="134" height="50" rx="25" fill="#dae9f7"/>
+<text y="9" fill="#0b2236" font-size="25">主攻 OH</text>
+<text y="-43" font-size="23" fill="#e8f4ff">6 号位</text></g><g transform="translate(425 375)">
+<rect x="-67" y="-25" width="134" height="50" rx="25" fill="#8af4da"/>
+<text y="9" fill="#0b2236" font-size="25">二传 S</text>
+<text y="-43" font-size="23" fill="#e8f4ff">1 号位</text></g>
+</g><g transform="translate(573 0)">
+<text x="260" y="49" font-size="30" fill="#fafbff">接起一传 · 二传插上</text>
+<rect x="10" y="90" width="500" height="350" rx="3" fill="#224660" stroke="#95bbd6" stroke-width="2"/>
+<path d="M10 90H510V252H10Z" fill="#2b526c"/>
+<path d="M10 252H510" stroke="#8db2c4" stroke-width="3" stroke-dasharray="13,9"/>
+<path d="M2 90H518" stroke="#e7eef7" stroke-width="6"/>
+<text x="260" y="80" fill="#bdd3e1" font-size="19">球网</text>
+<g fill="none" stroke="#8af4da" stroke-width="7" stroke-linecap="round" marker-end="url(#head)">
+<path d="M425 349Q404 272 350 170"/><path d="M95 195L58 125"/><path d="M260 195L249 127"/><path d="M425 195L467 127"/></g>
+<text fill="#fff" font-size="25" x="324" y="293">二传插上</text>
+<g transform="translate(95 209)">
+<rect x="-67" y="-25" width="134" height="50" rx="25" fill="#ffda85"/>
+<text y="9" fill="#0b2236" font-size="25">主攻 OH</text>
+</g><g transform="translate(260 209)">
+<rect x="-67" y="-25" width="134" height="50" rx="25" fill="#ffda85"/>
+<text y="9" fill="#0b2236" font-size="25">副攻 MB</text>
+</g><g transform="translate(425 209)">
+<rect x="-67" y="-25" width="134" height="50" rx="25" fill="#ffda85"/>
+<text y="9" fill="#0b2236" font-size="25">接应 OP</text>
+</g><g transform="translate(95 375)">
+<rect x="-67" y="-25" width="134" height="50" rx="25" fill="#dae9f7"/>
+<text y="9" fill="#0b2236" font-size="25">副攻 MB</text>
+</g><g transform="translate(260 375)">
+<rect x="-67" y="-25" width="134" height="50" rx="25" fill="#dae9f7"/>
+<text y="9" fill="#0b2236" font-size="25">主攻 OH</text>
+</g><g transform="translate(425 375)">
+<rect x="-67" y="-25" width="134" height="50" rx="25" fill="#8af4da"/>
+<text y="9" fill="#0b2236" font-size="25">二传 S</text>
+</g>
+</g>
+<text x="560" y="475" font-size="21" font-weight="normal" fill="#d1dfeb">我方视角 · 二传在后排的一个轮次 · 站位示意</text>
+</g></svg>
