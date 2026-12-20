@@ -2,7 +2,9 @@
 
 [返回项目首页](../README.md)　·　[实测对比](COMPARISON.md)　·　[本次更新](RELEASE-v1.4.1.md)　·　[开发与测试](DEVELOPMENT.md)
 
-《Just Volleyball》Windows Steam 版离线 6v6 五一配备。适配 Build 27415229，Godot 4.7.1。支持已有的简体汉化。联网游玩前请卸载本 Mod 并重启游戏。
+《Just Volleyball》Windows Steam 版离线 6v6 五一配备。适配 Build 27415229，Godot 4.7.1。支持已有的简体汉化。
+
+**建议联机前退出游戏，双击安装器里的「2-卸载.cmd」，再从 Steam 重新启动。** 战术只在本地满员 6v6 人机比赛中生效，但选择「原版 AI」后菜单脚本仍会加载。[游戏在线协议第 3 条](https://store.steampowered.com/eula/5037200_eula_0)禁止在线游玩时修改游戏。
 
 ## 玩家快速安装
 
