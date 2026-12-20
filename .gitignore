@@ -1,0 +1,17 @@
+/local/
+/backup*/
+/lab/
+/dist/
+.godot/
+*.pck
+*.exe
+*.dll
+*.vbr
+*.zip
+*.log
+*.bak
+*.tmp
+*.uid
+/override.cfg
+settings.json
+profiles.json
