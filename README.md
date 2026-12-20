@@ -52,7 +52,7 @@
 
 ## 下载与安装
 
-适用 Windows Steam 版（Build 27415229），装没装汉化都能用。**仅供离线本地满员 6v6 使用。** 安装后脚本随游戏启动。联网游玩前请先卸载 Mod 并重启游戏，详见[游戏在线协议第 3 条](https://store.steampowered.com/eula/5037200_eula_0)。
+适用 Windows Steam 版（Build 27415229），装没装汉化都能用。**仅供离线本地满员 6v6 使用。**
 
 1. 从 [Releases](https://github.com/mxjjk/JustVolleyball-Tactics/releases/latest) 下载 [VolleyTactics-v1.4.1-Windows.zip](https://github.com/mxjjk/JustVolleyball-Tactics/releases/download/v1.4.1/VolleyTactics-v1.4.1-Windows.zip)。
 2. 退出游戏和汉化切换器。Steam 里右键游戏 → **管理 → 浏览本地文件**，把压缩包解压到 `volleyball.exe` 所在目录。
@@ -60,7 +60,11 @@
 
 进 **本地 → 标准**，点 **二传设置 → 固定二传**，选好位置和双方难度，点「确定」。
 
-安装器文件夹先留着。退出游戏后，双击 **2-卸载.cmd** 可以卸载，**3-导出诊断包.cmd** 可以打包日志。其他改动电脑球员行为的 Mod 可能会冲突。
+请保留安装器文件夹。退出游戏后，双击 **3-导出诊断包.cmd** 可以打包日志。其他改动电脑球员行为的 Mod 可能会冲突。
+
+### 联机前建议卸载
+
+**建议联机前退出游戏，双击安装器里的「2-卸载.cmd」，再从 Steam 重新启动。** 战术只在本地满员 6v6 人机比赛中生效，但选择「原版 AI」后菜单脚本仍会加载。[游戏在线协议第 3 条](https://store.steampowered.com/eula/5037200_eula_0)禁止在线游玩时修改游戏。
 
 [玩家手册与常见问题](docs/PLAY.md) · [开发与测试](docs/DEVELOPMENT.md)
 
